@@ -21,9 +21,9 @@
 | 🔒 **HTTPS & TLS** | certificates, protocols, HSTS |
 | 🧱 **HTTP headers** | CSP, framing, MIME sniffing and more |
 | ✉️ **Email** | SPF, DKIM and DMARC |
-| 🌐 **DNS & exposure** | records and publicly exposed files |
+| 🌐 **DNS & exposure** | records, open ports and subdomains in public sources |
 
-Passive by design: no intrusion, no sign-up, about 20 seconds per domain. Built in Portugal for small businesses and agencies.
+Passive by design: one HEAD request, no intrusion, no sign-up, about 20 seconds per domain. Every PDF report carries a code you can [verify](https://spyresec.com/en/verificar). Built in Portugal for small businesses and agencies.
 
 <p align="center">
   <a href="https://www.linkedin.com/company/spyresec">LinkedIn</a> ·
