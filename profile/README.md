@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://spyresec.com"><img src="banner.png" alt="SpyreSec — The attacker's view" width="100%"></a>
+  <a href="https://spyresec.com/en"><img src="banner.png" alt="SpyreSec — The attacker's view" width="100%"></a>
 </p>
 
 <p align="center">
@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://spyresec.com/scan"><b>Scan your site</b></a> ·
-  <a href="https://spyresec.com/metodologia">Methodology</a> ·
-  <a href="https://spyresec.com/bot">Our bot</a> ·
-  <a href="https://spyresec.com/security">Report a vulnerability</a>
+  <a href="https://spyresec.com/en/scan"><b>Scan your site</b></a> ·
+  <a href="https://spyresec.com/en/metodologia">Methodology</a> ·
+  <a href="https://spyresec.com/en/bot">Our bot</a> ·
+  <a href="https://spyresec.com/en/security">Report a vulnerability</a>
 </p>
 
 ---
